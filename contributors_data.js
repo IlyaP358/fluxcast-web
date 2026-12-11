@@ -220,6 +220,26 @@ const CONTRIBUTORS_DATA = [
     "platform": "github"
   },
   {
+    "name": "SwiatLinuksa",
+    "url": "https://github.com/SwiatLinuksa",
+    "platform": "github"
+  },
+  {
+    "name": "Tenyama",
+    "url": "https://github.com/Tenyama",
+    "platform": "github"
+  },
+  {
+    "name": "Yurii201811",
+    "url": "https://github.com/Yurii201811",
+    "platform": "github"
+  },
+  {
+    "name": "suirindo",
+    "url": "https://github.com/suirindo",
+    "platform": "github"
+  },
+  {
     "name": "Utkarsh",
     "url": "https://github.com/UtkarshVerma",
     "platform": "discord",
