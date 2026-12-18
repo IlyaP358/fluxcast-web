@@ -245,6 +245,31 @@ const CONTRIBUTORS_DATA = [
     "platform": "github"
   },
   {
+    "name": "GiosiGiova125",
+    "url": "https://github.com/GiosiGiova125",
+    "platform": "github"
+  },
+  {
+    "name": "IzonIcy",
+    "url": "https://github.com/IzonIcy",
+    "platform": "github"
+  },
+  {
+    "name": "NginxL",
+    "url": "https://github.com/NginxL",
+    "platform": "github"
+  },
+  {
+    "name": "pujitha24",
+    "url": "https://github.com/pujitha24",
+    "platform": "github"
+  },
+  {
+    "name": "maximilianfeix",
+    "url": "https://github.com/maximilianfeix",
+    "platform": "github"
+  },
+  {
     "name": "Utkarsh",
     "url": "https://github.com/UtkarshVerma",
     "platform": "discord",
