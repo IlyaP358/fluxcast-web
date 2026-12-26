@@ -270,6 +270,16 @@ const CONTRIBUTORS_DATA = [
     "platform": "github"
   },
   {
+    "name": "Thakonkert",
+    "url": "https://github.com/Thakonkert",
+    "platform": "github"
+  },
+  {
+    "name": "mountaa",
+    "url": "https://github.com/mountaa",
+    "platform": "github"
+  },
+  {
     "name": "Utkarsh",
     "url": "https://github.com/UtkarshVerma",
     "platform": "discord",
@@ -325,5 +335,11 @@ const SUPPORTERS_DATA = [
     "url": "https://ko-fi.com/fluxcast",
     "platform": "kofi",
     "avatar_url": "https://ko-fi.com/img/anon4.png?v=1"
+  },
+  {
+    "name": "can 🐗🐹🐰",
+    "url": "https://ko-fi.com/fluxcast",
+    "platform": "kofi",
+    "avatar_url": "https://storage.ko-fi.com/cdn/useruploads/b9c32c8a-423e-4261-a3b4-bcae1bd43fc9.png"
   }
 ];
